@@ -1,0 +1,12 @@
+# Data analysis
+pandas
+numpy
+jupyterlab
+ipympl
+
+# Machine Learning
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
